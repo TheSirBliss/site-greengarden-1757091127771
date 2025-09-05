@@ -1,0 +1,7 @@
+.container {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  min-height: calc(100vh - 50px); /* Aggiunto per evitare che il contenuto sia coperto dal footer */
+  box-sizing: border-box; /* Include padding e border nella larghezza */
+}

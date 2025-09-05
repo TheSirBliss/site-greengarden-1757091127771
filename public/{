@@ -1,0 +1,21 @@
+"name": "greengarden",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "",
+    "autoprefixer": "",
+    "postcss": "",
+    "tailwindcss": "",
+    "next": "",
+    "react": "",
+    "react-dom": ""
+  }
+}
